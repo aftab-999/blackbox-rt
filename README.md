@@ -57,6 +57,16 @@ Warnings are errors (`-Wall -Wextra -Wshadow -Wconversion -Werror`).
 * The console writes settings through the same Modbus validator, so there is one set of rules.
 * No dynamic allocation, no recursion, fixed-size buffers everywhere.
 
+## Board files
+
+`pcb/p1.sch` and `pcb/p1.brd` are the Eagle 9.6 XML schematic and the routed four-layer board: 59 parts,
+35 nets, all closed, with a GND pour on both outer layers and a 3V3 plane. `pcb/p1_gerbers.zip` is the
+fabrication set and `pcb/p1_copper_top.png` is a render of the top copper. `schematic/` has the same
+schematic as an A3 vector PDF and a 300 dpi PNG, and `docs/circuit.pdf` is the bench sheet.
+
+The board has never been fabricated. The Eagle files have not been opened in Eagle, KiCad or EasyEDA,
+so no claim is made that they import anywhere; the Gerbers are the fab data.
+
 ## Limits
 
 - Never flashed, never powered, never measured. The target image links with Arm GNU 13.3.1, and no board has run it.
